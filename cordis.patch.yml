@@ -1,0 +1,18 @@
+- insert:
+    - id: memorix-pulse
+      name: dsh-memorix-pulse
+      config:
+        recall: true
+        capture: true
+        topK: 5
+        maxChars: 2800
+        timeoutMs: 4500
+        llmTimeoutMs: 25000
+        dashboard: true
+        profile: full
+        embedding:
+          baseUrl: ''
+          model: ''
+          apiKeyEnv: PULSE_EMBED_KEY
+          minScore: 0.48
+          timeoutMs: 2500

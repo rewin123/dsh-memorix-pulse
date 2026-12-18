@@ -1,0 +1,58 @@
+<section id="pulse">
+  <main>
+    <header>
+      <div class="brand">
+        <svg
+          viewBox="0 0 40 40"
+          width="38"
+          height="38"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3.3"
+          stroke-linecap="round"
+        >
+          <path d="M4 24V16M10 30V10M16 35V5M22 29V11M28 25V15M34 31V9" /></svg
+        ><b>Memorix <em>Pulse</em></b>
+      </div>
+      <span class="divider"></span>
+      <div id="folder"></div>
+      <select id="project" title="Git-проект" aria-label="Проект"></select
+      ><span class="spacer"></span><span id="live">Подключение</span
+      ><button class="icon" id="refresh" title="Обновить"></button
+      ><button class="primary" id="new">＋ Новая запись</button>
+      <button id="back" title="Вернуться в чат">← Чат</button>
+    </header>
+    <nav aria-label="Разделы памяти"></nav>
+    <div class="frame">
+      <div id="intro">
+        <div>
+          <div class="label" id="kicker">MEMORIX / PULSE</div>
+          <h1 id="title">Обзор памяти</h1>
+        </div>
+        <button id="searchLink">Поиск по памяти <kbd>Ctrl K</kbd></button>
+      </div>
+      <div id="error" hidden></div>
+      <div id="controls" hidden>
+        <form id="query">
+          <input
+            type="search"
+            placeholder="Введите запрос или фразу…"
+            aria-label="Запрос"
+            id="input"
+          /><button class="primary">Найти</button>
+        </form>
+        <select id="filter" aria-label="Статус">
+          <option value="all">Все статусы</option>
+          <option value="active">Активные</option>
+          <option value="resolved">Закрытые</option>
+          <option value="archived">Архив</option>
+          <option value="git">Git Memory</option>
+          <option value="indexed">С вектором</option></select
+        ><button id="clear">Сброс</button>
+      </div>
+      <div id="view"></div>
+    </div>
+  </main>
+  <dialog><div id="modal"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+</section>

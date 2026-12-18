@@ -1,0 +1,73 @@
+{
+  "name": "dsh-memorix-pulse",
+  "version": "2.0.0",
+  "description": "Native Memory system panel, recall and capture for DeepSeek Harness 0.3.0",
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "*.js",
+    "web",
+    "cordis.patch.yml",
+    "README.md",
+    "test",
+    "verify.mjs",
+    "recall.mjs",
+    "TESTS.md",
+    "build.mjs",
+    "catalog.json",
+    "MEMORIX-LICENSE",
+    "INTEGRATION.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  },
+  "engines": {
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": ">=0.3.0-rc.1 <0.3.1-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.3.0-rc.1 <0.3.1-0",
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.1 <0.3.1-0"
+  },
+  "dependencies": {
+    "memorix": "2.0.2"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "verify": "node verify.mjs",
+    "build": "node build.mjs",
+    "prepack": "node build.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rewin123/dsh-memorix-pulse.git"
+  },
+  "homepage": "https://github.com/rewin123/dsh-memorix-pulse#readme",
+  "bugs": {
+    "url": "https://github.com/rewin123/dsh-memorix-pulse/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "memorix",
+    "memory"
+  ]
+}
